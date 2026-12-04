@@ -19,6 +19,8 @@ jobs:
         run: echo "PMS CI workflow started"
       - name: Checkout source code
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Inspect project structure
         run: |
