@@ -17,6 +17,14 @@ jobs:
 
       - name: Start workflow
         run: echo "PMS CI workflow started"
+              - name: Checkout source code
+        uses: actions/checkout@v4
+
+      - name: Inspect project structure
+        run: |
+          pwd
+          ls -la
+          ls -la pms-voice-bot-orchestrator
 
       - name: Check Python version
         run: python3 --version
