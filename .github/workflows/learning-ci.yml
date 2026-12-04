@@ -17,7 +17,7 @@ jobs:
 
       - name: Start workflow
         run: echo "PMS CI workflow started"
-              - name: Checkout source code
+      - name: Checkout source code
         uses: actions/checkout@v4
 
       - name: Inspect project structure
