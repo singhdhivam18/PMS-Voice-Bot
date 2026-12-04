@@ -2,8 +2,8 @@ name: PMS - Learning CI
 
 on:
   push:
-  branches:
-    - ci/learning-v2
+    branches:
+      - ci/learning-v2
 
 permissions:
   contents: read
