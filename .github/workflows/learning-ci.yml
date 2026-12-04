@@ -1,0 +1,28 @@
+name: PMS - Learning CI
+
+on:
+  push:
+    branches:
+      - ci/learning
+
+permissions:
+  contents: read
+
+jobs:
+  learning:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Start workflow
+        run: echo "PMS CI workflow started"
+
+      - name: Check Python version
+        run: python3 --version
+
+      - name: Check Docker version
+        run: docker --version
+
+      - name: Complete workflow
+        run: echo "CI workflow completed successfully"
